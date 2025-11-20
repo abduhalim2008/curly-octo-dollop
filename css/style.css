@@ -1,0 +1,80 @@
+
+*{
+   box-sizing: border-box;
+   margin: 0; 
+}
+.calculator {
+    background-color: antiquewhite;
+    padding: 20px;
+    max-width: 400px;
+    margin: 0 auto;
+    border: solid 1px #cfa164;
+    box-shadow:5px  10px 20px rgba(96, 136, 230, 0.3);
+    border-radius: 4px;
+    margin-top: 50px;
+}
+
+#natija{
+    width: 100%;
+    padding: 10px;
+    font-size: 20px;
+    border: none;
+    box-shadow:0 2px 5px rgba(0, 0, 0, 0.3);
+    border-radius: 6px;
+}
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 10px;
+    margin-top: 20px;
+
+}
+button{
+    padding: 10px;
+    font-size: 20px;
+    grid-template-columns: repeat(4, 1fr);
+    border-radius: 5px;
+    cursor: pointer;
+    transition:background-color 0.3 ease;
+}
+button:hover {
+    background-color: #ddd;
+    transform: scale(1.1); 
+    border: 2px solid#2121d3
+    ;
+}
+.c{
+    background-color: #e64c4c;
+
+}
+.c:hover {
+  background-color: #f58c8c;
+    transform: scale(1.1); 
+    border: 2px solid #21a3d3;
+   
+}
+.raqam, .nuqta{
+    background-color: #fff;
+    color: #444;
+}
+.teng{
+    background-color: greenyellow;
+    grid-row: span 3;
+    color: white;
+
+}
+.teng:hover {
+    background-color: #c6f58c;
+    transform: scale(1.1); 
+    border: 2px solid #3053e0;
+
+}
+.opertor{
+    background-color: #2121d3;
+}
+.opertor:hover {
+    background-color: #8ccdf5;
+    transform: scale(1.1); 
+    border: 2px solid #3053e0;
+ 
+}
